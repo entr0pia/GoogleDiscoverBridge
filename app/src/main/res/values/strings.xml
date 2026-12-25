@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Google Discover Bridge</string>
+    <string name="app_description">Allows third-party launchers and Discover companion bridges to bind Google App DrawerOverlayService on user builds.</string>
+</resources>

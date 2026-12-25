@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Google Discover Bridge</string>
+    <string name="app_description">允许第三方桌面与 Discover 桥接应用在量产系统上正常绑定 Google App 的负一屏服务。</string>
+</resources>
