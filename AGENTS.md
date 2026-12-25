@@ -106,7 +106,7 @@ Outputs:
 ### Signing & GitHub Actions
 
 - **Local optional signing**: Reads untracked `local.properties` keys `RELEASE_STORE_FILE`, `RELEASE_STORE_PASSWORD`, `RELEASE_KEY_ALIAS`, `RELEASE_KEY_PASSWORD`. Never commit `local.properties`, keystores, or paths containing local usernames.
-- **CI/CD** (`.github/workflows/release.yml`): Triggered on `v*` tag push or manual `workflow_dispatch`. Uses GitHub Secrets `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD` to run `zipalign`, PKCS12 `apksigner sign`, `apksigner verify`, and `META-INF/xposed/*` integrity verification before uploading the artifact and creating a GitHub Release.
+- **CI/CD** (`.github/workflows/release.yml`): Triggered on `v*` tag push or manual `workflow_dispatch`. Uses GitHub Secrets `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD` to run `zipalign`, PKCS12 `apksigner sign`, `apksigner verify`, and `META-INF/xposed/*` integrity verification before uploading the artifact and creating a GitHub Release. When optional secret `XPOSED_REPO_PAT` (Classic PAT with `public_repo` scope) is set, it also mirrors the signed APK release to `Xposed-Modules-Repo/io.github.entr0pia.googlediscoverbridge` under tag `<versionCode>-<versionName>`.
 
 ## On-Device Verification
 
